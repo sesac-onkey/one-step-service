@@ -49,7 +49,7 @@ import tools.jackson.databind.ObjectMapper;
 public class GeminiConversationProvider implements AiConversationProvider {
 
     static final String BASE_URL = "https://generativelanguage.googleapis.com";
-    static final String DEFAULT_MODEL = "gemini-2.5-flash";
+    static final String DEFAULT_MODEL = "gemini-3.5-flash";
     static final Duration READ_TIMEOUT = Duration.ofSeconds(12);
     static final Duration CONNECT_TIMEOUT = Duration.ofSeconds(5);
 

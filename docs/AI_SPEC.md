@@ -6,7 +6,7 @@
 
 | 포트 | 기본 | 실제 연동 | 켜는 법 |
 |---|---|---|---|
-| `AiConversationProvider` | `MockConversationProvider` (규칙·대본) | `GeminiConversationProvider` | `GEMINI_ENABLED=true`, `GEMINI_API_KEY`, `GEMINI_MODEL`(기본 `gemini-2.5-flash`) |
+| `AiConversationProvider` | `MockConversationProvider` (규칙·대본) | `GeminiConversationProvider` | `GEMINI_ENABLED=true`, `GEMINI_API_KEY`, `GEMINI_MODEL`(기본 `gemini-3.5-flash`) |
 | `ProgramProvider` | `MockProgramProvider` (`mock/programs.json`) | `OntongYouthProgramProvider` (온통청년 `/go/ythip/getPlcy`) | `YOUTHCENTER_ENABLED=true`, `YOUTHCENTER_API_KEY` |
 
 온통청년: 등록된 정책 전체(2026-10-28 기준 3,644건)를 1,000건씩 받아 **서울시가 진행하는 정책만**(주관·등록·상위 기관 이름이 "서울특별시"로 시작, 같은 날 130건) 6시간 메모리 캐시에 둔다(서버가 뜨면 미리 받음). 대상 지역에 서울이 들어 있어도 다른 지역·중앙 부처가 운영하는 정책은 뺀다. 기간이 끝난 정책도 `closed: true`로 두고 뒤로 보낸다. id는 `ontong-{plcyNo}`.
